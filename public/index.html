@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>City Dashboard (2GIS)</title>
+
+    <script src="https://maps.api.2gis.ru/2.0/loader.js?pkg=full"></script>
+
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="app.js"></script>
+</head>
+
+<body>
+<header class="container header">
+    <h1>City Dashboard (2GIS)</h1>
+    <p class="muted">City → Coordinates → Map + 2 server-side APIs</p>
+</header>
+
+<main class="container grid">
+    <section class="card">
+        <h2>Search</h2>
+
+        <form id="searchForm" class="form">
+            <label class="label">
+                City
+                <input id="cityInput" class="input" placeholder="Например: Almaty" />
+            </label>
+
+            <div class="row">
+                <button id="searchBtn" class="btn" type="submit">Get Data</button>
+            </div>
+        </form>
+
+        <div id="status" class="status"></div>
+    </section>
+
+    <section class="card">
+        <h2>Facts (Wikipedia)</h2>
+        <div id="factsBox" class="box muted">—</div>
+    </section>
+
+    <section class="card">
+        <h2>Currency</h2>
+        <div id="currencyBox" class="box muted">—</div>
+    </section>
+
+    <section class="card mapCard">
+        <h2>Map</h2>
+        <div id="map"></div>
+    </section>
+</main>
+
+<footer class="container footer">
+    <span class="muted">Backend: /api/city, /api/facts, /api/currency</span>
+</footer>
+</body>
+</html>

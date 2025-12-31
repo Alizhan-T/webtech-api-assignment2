@@ -1,0 +1,12 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Env
+.env
+
+# IDE
+.idea/
+
+# OS
+.DS_Store

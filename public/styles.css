@@ -1,0 +1,108 @@
+:root {
+    --bg: #0b0f17;
+    --card: #121a27;
+    --text: #e8eefc;
+    --muted: #a7b3cc;
+    --border: rgba(255,255,255,0.08);
+    --btn: #2b6cff;
+    --btn2: rgba(255,255,255,0.08);
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+.container { width: min(1100px, 92vw); margin: 0 auto; }
+.header { padding: 24px 0 6px; }
+.footer { padding: 18px 0 28px; }
+.muted { color: var(--muted); }
+
+.grid {
+    display: grid;
+    gap: 14px;
+    grid-template-columns: repeat(12, 1fr);
+    padding: 14px 0 20px;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    grid-column: span 6;
+}
+
+.mapCard { grid-column: span 12; }
+
+#map {
+    width: 100%;
+    height: 360px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+}
+
+.form { display: grid; gap: 10px; }
+.label { display: grid; gap: 6px; font-size: 14px; color: var(--muted); }
+
+.input {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: rgba(255,255,255,0.04);
+    color: var(--text);
+    outline: none;
+}
+
+.row { display: flex; gap: 10px; flex-wrap: wrap; }
+
+.btn {
+    border: 0;
+    cursor: pointer;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: var(--btn);
+    color: white;
+    font-weight: 600;
+}
+
+.btn.secondary { background: var(--btn2); color: var(--text); border: 1px solid var(--border); }
+
+.status { margin-top: 10px; font-size: 14px; color: var(--muted); min-height: 18px; }
+.box { font-size: 14px; color: var(--text); }
+
+.kv { display: grid; gap: 6px; }
+.kv div {
+    padding: 8px 10px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: rgba(255,255,255,0.03);
+}
+.kv b { color: var(--muted); font-weight: 600; }
+
+.inline {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.thumb {
+    width: 72px;
+    height: 72px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    object-fit: cover;
+}
+
+@media (max-width: 860px) {
+    .card { grid-column: span 12; }
+    #map { height: 320px; }
+}
