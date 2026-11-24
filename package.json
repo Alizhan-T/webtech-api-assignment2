@@ -1,12 +1,27 @@
 {
-  "name": "webtech-api-assignment2",
+  "name": "city-dashboard",
   "version": "1.0.0",
-  "description": "Assignment 2 - Weather API with extra server-side APIs",
+  "description": "Interactive City Dashboard web app combining geocoding, maps, Wikipedia insights, and live country currency rates.",
   "main": "server.js",
   "type": "commonjs",
-  "scripts": {
-    "start": "node server.js"
+  "engines": {
+    "node": ">=18.0.0"
   },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "city-dashboard",
+    "nodejs",
+    "express",
+    "leaflet",
+    "2gis",
+    "wikipedia-api",
+    "exchange-rates"
+  ],
+  "author": "Alizhan Toleukhan",
+  "license": "MIT",
   "dependencies": {
     "dotenv": "^16.4.5",
     "express": "^4.19.2"

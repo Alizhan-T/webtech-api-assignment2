@@ -1,11 +1,22 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-    <title>City Dashboard (2GIS)</title>
+    <title>City Dashboard — Maps, Insights &amp; Live FX</title>
 
-    <script src="https://maps.api.2gis.ru/2.0/loader.js?pkg=full"></script>
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+        crossorigin=""
+    />
+    <script
+        defer
+        src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+        crossorigin=""
+    ></script>
 
     <link rel="stylesheet" href="styles.css" />
     <script defer src="app.js"></script>
@@ -13,46 +24,71 @@
 
 <body>
 <header class="container header">
-    <h1>City Dashboard (2GIS)</h1>
-    <p class="muted">City → Coordinates → Map + 2 server-side APIs</p>
+    <div class="header-row">
+        <div>
+            <h1>City Dashboard</h1>
+            <p class="muted">Geocoding, interactive maps, Wikipedia city briefs &amp; dynamic country currency rates</p>
+        </div>
+        <span id="providerBadge" class="pill">Ready</span>
+    </div>
 </header>
 
 <main class="container grid">
-    <section class="card">
-        <h2>Search</h2>
-
-        <form id="searchForm" class="form">
-            <label class="label">
-                City
-                <input id="cityInput" class="input" placeholder="Например: Almaty" />
-            </label>
-
-            <div class="row">
-                <button id="searchBtn" class="btn" type="submit">Get Data</button>
+    <section class="card searchCard">
+        <div class="card-head">
+            <h2>Explore a City</h2>
+            <div class="chips" aria-label="Quick city examples">
+                <button type="button" class="chip" data-city="Almaty">Almaty</button>
+                <button type="button" class="chip" data-city="Tokyo">Tokyo</button>
+                <button type="button" class="chip" data-city="London">London</button>
+                <button type="button" class="chip" data-city="Paris">Paris</button>
+                <button type="button" class="chip" data-city="New York">New York</button>
             </div>
+        </div>
+
+        <form id="searchForm" class="search-form">
+            <label class="sr-only" for="cityInput">City name</label>
+            <input
+                id="cityInput"
+                class="input"
+                type="text"
+                placeholder="Enter any city (e.g. Almaty, Tokyo, Zurich)..."
+                autocomplete="off"
+                required
+            />
+            <button id="searchBtn" class="btn" type="submit">Explore</button>
         </form>
 
-        <div id="status" class="status"></div>
+        <div id="status" class="status" role="status" aria-live="polite"></div>
     </section>
 
     <section class="card">
-        <h2>Facts (Wikipedia)</h2>
-        <div id="factsBox" class="box muted">—</div>
+        <div class="card-head">
+            <h2>City Facts</h2>
+            <span class="tag">Wikipedia</span>
+        </div>
+        <div id="factsBox" class="box muted">Search for a city to load its Wikipedia overview.</div>
     </section>
 
     <section class="card">
-        <h2>Currency</h2>
-        <div id="currencyBox" class="box muted">—</div>
+        <div class="card-head">
+            <h2>Currency &amp; Live Rates</h2>
+            <span id="currencyBadge" class="tag">FX</span>
+        </div>
+        <div id="currencyBox" class="box muted">Local currency and exchange rates update automatically per country.</div>
     </section>
 
     <section class="card mapCard">
-        <h2>Map</h2>
+        <div class="card-head">
+            <h2>Interactive Map</h2>
+            <span id="coordsBadge" class="tag">43.2389, 76.8897</span>
+        </div>
         <div id="map"></div>
     </section>
 </main>
 
 <footer class="container footer">
-    <span class="muted">Backend: /api/city, /api/facts, /api/currency</span>
+    <span class="muted">Server-side REST proxy: <code>/api/city</code> · <code>/api/facts</code> · <code>/api/currency</code> · <code>/health</code></span>
 </footer>
 </body>
 </html>

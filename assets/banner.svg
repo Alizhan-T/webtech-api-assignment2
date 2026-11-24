@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="City Dashboard — Maps, Wikipedia Insights and Live FX Rates">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0D1526"/>
+      <stop offset="100%" stop-color="#132240"/>
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="80%" cy="32%" r="46%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueGlow" cx="20%" cy="84%" r="44%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#cyanGlow)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#blueGlow)"/>
+  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#topBar)"/>
+
+  <!-- Pill Badge -->
+  <g transform="translate(64, 52)">
+    <rect x="0" y="0" width="276" height="30" rx="15" fill="#121C30" stroke="#283B5E" stroke-width="1"/>
+    <circle cx="16" cy="15" r="4.5" fill="#38BDF8"/>
+    <text x="30" y="19.5" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="600" letter-spacing="0.4">NODE.JS · EXPRESS · LEAFLET · 3 APIS</text>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="64" y="140" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="50" font-weight="800" letter-spacing="-1.2">City Dashboard</text>
+  <text x="64" y="178" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="18.5">Global geocoding, interactive Leaflet maps, Wikipedia briefs &amp; live country FX</text>
+
+  <!-- Feature Chips -->
+  <g transform="translate(64, 214)" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="13" font-weight="600">
+    <rect x="0" y="0" width="170" height="34" rx="10" fill="#121C30" stroke="#283B5E"/>
+    <text x="85" y="21.5" text-anchor="middle" fill="#38BDF8">2GIS + Nominatim</text>
+
+    <rect x="182" y="0" width="142" height="34" rx="10" fill="#121C30" stroke="#283B5E"/>
+    <text x="253" y="21.5" text-anchor="middle" fill="#93C5FD">Wikipedia API</text>
+
+    <rect x="336" y="0" width="152" height="34" rx="10" fill="#121C30" stroke="#283B5E"/>
+    <text x="412" y="21.5" text-anchor="middle" fill="#4ADE80">Dynamic FX Rates</text>
+
+    <rect x="500" y="0" width="138" height="34" rx="10" fill="#121C30" stroke="#283B5E"/>
+    <text x="569" y="21.5" text-anchor="middle" fill="#FDBA74">Zero-Config Run</text>
+  </g>
+
+  <!-- Right-side Geo + FX Telemetry Widget -->
+  <g transform="translate(796, 46)">
+    <rect x="0" y="0" width="340" height="228" rx="18" fill="#0F172A" fill-opacity="0.90" stroke="#283B5E" stroke-width="1.2"/>
+    <text x="22" y="34" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.8">LIVE CITY TELEMETRY</text>
+    <rect x="242" y="18" width="76" height="22" rx="11" fill="#172554" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="280" y="33" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">JP · JPY</text>
+
+    <text x="22" y="80" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="30" font-weight="800">Tokyo, Japan</text>
+    <text x="22" y="102" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5">35.6762° N, 139.6503° E</text>
+
+    <!-- Stylized mini map lines -->
+    <g transform="translate(22, 118)">
+      <rect x="0" y="0" width="296" height="54" rx="10" fill="#0B1221" stroke="#1E293B"/>
+      <path d="M 12 42 Q 70 16 140 28 T 284 18" fill="none" stroke="#2563EB" stroke-opacity="0.45" stroke-width="2"/>
+      <path d="M 32 10 L 96 48 M 188 8 L 222 48" stroke="#334155" stroke-width="1.2"/>
+      <circle cx="148" cy="27" r="11" fill="#38BDF8" fill-opacity="0.22"/>
+      <circle cx="148" cy="27" r="5" fill="#38BDF8" stroke="#F8FAFC" stroke-width="2"/>
+      <text x="172" y="31" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif" font-size="11.5" font-weight="600">Leaflet + OSM Tiles</text>
+    </g>
+
+    <!-- FX strip -->
+    <rect x="22" y="184" width="142" height="28" rx="8" fill="#1E293B"/>
+    <text x="93" y="202" text-anchor="middle" fill="#4ADE80" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">1 USD = 150.25 ¥</text>
+    <rect x="174" y="184" width="144" height="28" rx="8" fill="#1E293B"/>
+    <text x="246" y="202" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">7/7 tests pass</text>
+  </g>
+</svg>
